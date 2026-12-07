@@ -151,6 +151,10 @@ public class MenuPrincipal extends JFrame implements ActionListener {
 			else if (ChoixOption.equals("Mise a jour Visite")) {
 				ouvrirFenetre(new JIFVisiteModif());
 			}
+			
+			else if (ChoixOption.equals("Consultation Visite")) {
+				ouvrirFenetre(new JIFVisiteListe(this));
+			}
 
 		}
 
